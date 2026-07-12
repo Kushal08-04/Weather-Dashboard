@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Dashboard</title>
+
+    <meta name="description"
+        content="Real-time weather dashboard using JavaScript, Fetch API, Async Await and OpenWeather API.">
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+
+            <h1>🌤 Weather Dashboard</h1>
+
+            <p>Real-Time Weather Information</p>
+
+        </header>
+
+        <!-- Search -->
+
+        <section class="search-section">
+
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter City Name">
+
+            <button id="searchBtn">
+
+                Search
+
+            </button>
+
+        </section>
+
+        <!-- Loading -->
+
+        <section id="loading" class="hidden">
+
+            <div class="loader"></div>
+
+            <p>Fetching Weather...</p>
+
+        </section>
+
+        <!-- Error -->
+
+        <section id="errorBox" class="hidden">
+
+            <p id="errorMessage"></p>
+
+        </section>
+
+        <!-- Weather Card -->
+
+        <section id="weatherCard" class="weather-card hidden">
+
+            <div class="weather-header">
+
+                <h2 id="cityName">
+
+                    New Delhi
+
+                </h2>
+
+                <img
+                    id="weatherIcon"
+                    src=""
+                    alt="Weather Icon">
+
+            </div>
+
+            <h1 id="temperature">
+
+                30°C
+
+            </h1>
+
+            <p id="weatherDescription">
+
+                Clear Sky
+
+            </p>
+
+            <div class="weather-grid">
+
+                <div class="info-card">
+
+                    <h3>Feels Like</h3>
+
+                    <p id="feelsLike">
+
+                        32°C
+
+                    </p>
+
+                </div>
+
+                <div class="info-card">
+
+                    <h3>Humidity</h3>
+
+                    <p id="humidity">
+
+                        65%
+
+                    </p>
+
+                </div>
+
+                <div class="info-card">
+
+                    <h3>Wind Speed</h3>
+
+                    <p id="wind">
+
+                        12 km/h
+
+                    </p>
+
+                </div>
+
+                <div class="info-card">
+
+                    <h3>Pressure</h3>
+
+                    <p id="pressure">
+
+                        1012 hPa
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

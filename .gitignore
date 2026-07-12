@@ -1,0 +1,21 @@
+# API Configuration
+js/config.js
+
+# Environment files
+.env
+.env.local
+
+# Node modules
+node_modules/
+
+# VS Code settings
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Logs
+*.log
